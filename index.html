@@ -1,49 +1,55 @@
-.background {
-  background-color: #EAE2D6;
-}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Notre Projet Web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="background" >
 
-nav {
-  background-color: #8B9A6E ;
-}
-nav a {
-  color: #F7F2EB; 
-}
+  <!-- 1. LA NAVBAR AVEC LES LIENS D'ANCRAGE (#) -->
+  <nav>
+    <a href="#accueil">Accueil</a> |
+    <a href="#apropos">À Propos</a> |
+    <a href="#offres">Nos Offres</a> |
+    <a href="#contact">Contact</a>
+  </nav>
 
-h1, h2 {
-  font-family: 'Playfair Display', serif;
-}
-p {
-  font-family : 'Sacramento' ; 
-}
+  <hr>
 
+  <!-- 2. SECTION ACCUEIL -->
+  <section id="accueil">
+    <h1>Cloud Matcha </h1>
+    <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=400" width="250">
+    <p>Bienvenue sur notre site officiel !</p>
+  </section>
 
-body {
-  background-color: #F7F2EB;
-  text-align: center;
-  padding: 20px;
-}
+  <hr>
 
-nav {
-  background-color: #8B9A6E;
-  padding: 12px;
-  border-radius: 8px;
-}
+  <!-- 3. SECTION À PROPOS -->
+  <section id="apropos">
+    <h2>À Propos de nous</h2>
+    <p>Nous sommes deux passionnées qui avons lancé Cloud Matcha pendant l'atelier SheHacks.</p>
+  </section>
 
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 10px;
-}
+  <hr>
 
-section {
-  background-color: #EFEAE1;
-  padding: 20px;
-  margin: 15px auto;
-  max-width: 500px;
-  border-radius: 12px;
-}
+  <!-- 4. SECTION NOS OFFRES -->
+  <section id="offres">
+    <h2>Nos Offres</h2>
+    <p>Matcha Cérémonial - 30 DH<br>Matcha Latte - 35 DH</p>
+  </section>
 
-img {
-  width: 250px;
-  border-radius: 10px;
-}
+  <hr>
+
+  <!-- 5. SECTION CONTACT -->
+  <section id="contact">
+    <h2>Contactez-nous</h2>
+    <p>Email : contact@cloudmatcha.com<br>Instagram : @cloudmatcha</p>
+  </section>
+
+</body>
+</html>
